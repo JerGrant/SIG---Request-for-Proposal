@@ -34,21 +34,6 @@ I hope you enjoy.
 - human review checklist
 - downloadable draft outputs
 
-## Screenshots
-<img width="1688" height="1335" alt="image" src="https://github.com/user-attachments/assets/ecbba413-aeb3-4918-9189-ec03e29abc09" />
-
-### Draft Response
-<img width="1662" height="1803" alt="image" src="https://github.com/user-attachments/assets/5629e6e2-bf33-4fbe-839b-386282653c8c" />
-
-<img width="1641" height="1853" alt="image" src="https://github.com/user-attachments/assets/b4684a57-d032-4117-a0d3-861a500b0741" />
-
-
-### Review & Risk
-<img width="1688" height="1778" alt="image" src="https://github.com/user-attachments/assets/5d21d4ca-3fec-4739-8814-ecfa31959d7e" />
-
-With Detailed AI Risk Review going into much more depth.
-<img width="1646" height="1874" alt="image" src="https://github.com/user-attachments/assets/3baa25e7-59b2-40bb-95ad-9604df0af636" />
-
 ## Why this matters
 
 Proposal work is often repetitive, time-sensitive, and hard to standardize. A tool like this can help teams move faster while still keeping review and governance in place.
