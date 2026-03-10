@@ -1,0 +1,8 @@
+[
+  "Do not invent client names.",
+  "Do not invent outcomes, percentages, or metrics.",
+  "Do not include confidential information in outputs.",
+  "Do not include PII in prompts or generated responses.",
+  "All generated responses require human review before external use.",
+  "Flag claims using terms like guarantee, best, proven, or 100% unless directly supported."
+]

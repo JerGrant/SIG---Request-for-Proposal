@@ -1,0 +1,16 @@
+Review the following draft response for risk.
+
+Check for:
+- unsupported claims
+- confidentiality concerns
+- invented details
+- vague statements needing review
+- any language that should be verified before external use
+
+Return:
+1. Risk Flags
+2. Governance Warnings
+3. Human Review Notes
+
+Draft Response:
+{draft}

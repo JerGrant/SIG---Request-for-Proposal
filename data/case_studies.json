@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Public University ERP Assessment",
+    "service_area": "ERP Modernization",
+    "client_type": "Public University",
+    "keywords": ["erp", "assessment", "roadmap", "higher education"],
+    "challenge": "An institution needed help evaluating ERP modernization priorities.",
+    "work_performed": "Conducted stakeholder interviews, process reviews, and roadmap planning.",
+    "outcome": "Produced a phased roadmap and implementation recommendations."
+  },
+  {
+    "title": "SIS Readiness Support",
+    "service_area": "SIS Transformation",
+    "client_type": "University",
+    "keywords": ["sis", "readiness", "implementation", "risk"],
+    "challenge": "A university needed support preparing for SIS transformation.",
+    "work_performed": "Reviewed governance, readiness, and implementation risks.",
+    "outcome": "Provided a readiness plan and risk mitigation recommendations."
+  },
+  {
+    "title": "CRM Process Improvement",
+    "service_area": "CRM",
+    "client_type": "Private College",
+    "keywords": ["crm", "admissions", "student journey", "process"],
+    "challenge": "A college wanted to improve CRM-supported enrollment workflows.",
+    "work_performed": "Assessed process gaps and recommended future-state improvements.",
+    "outcome": "Created a more consistent engagement model and workflow recommendations."
+  }
+]

@@ -1,0 +1,10 @@
+Summarize the AI-assisted RFP drafting result for a business audience.
+
+Include:
+- what the user asked
+- what sources were used
+- what the draft covers well
+- what still needs human review
+- the overall confidence level
+
+Keep it concise and professional.

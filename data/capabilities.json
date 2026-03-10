@@ -1,0 +1,42 @@
+[
+  {
+    "title": "ERP Modernization for Higher Education",
+    "service_area": "ERP Modernization",
+    "keywords": ["erp", "modernization", "finance", "hr", "implementation", "higher education"],
+    "description": "Supports colleges and universities with ERP assessment, roadmap planning, implementation support, and process alignment.",
+    "approved_claims": [
+      "Experienced in higher-education ERP transformation support",
+      "Supports roadmap development, stakeholder alignment, and implementation planning"
+    ]
+  },
+  {
+    "title": "SIS Transformation and Advisory",
+    "service_area": "SIS Transformation",
+    "keywords": ["sis", "student information system", "implementation", "migration", "student records"],
+    "description": "Advises institutions on SIS strategy, modernization planning, risk mitigation, and implementation readiness.",
+    "approved_claims": [
+      "Supports SIS transformation planning and implementation readiness",
+      "Helps reduce delivery risk through structured advisory and governance"
+    ]
+  },
+  {
+    "title": "CRM Strategy and Optimization",
+    "service_area": "CRM",
+    "keywords": ["crm", "admissions", "student success", "enrollment", "constituent engagement"],
+    "description": "Supports CRM strategy, process redesign, and platform optimization for student and institutional engagement.",
+    "approved_claims": [
+      "Supports CRM strategy and operating model alignment",
+      "Helps institutions improve process consistency and platform adoption"
+    ]
+  },
+  {
+    "title": "Cybersecurity Advisory",
+    "service_area": "Cybersecurity",
+    "keywords": ["cybersecurity", "security", "risk", "compliance", "assessment"],
+    "description": "Provides cybersecurity advisory services including assessments, risk reviews, and strategic planning.",
+    "approved_claims": [
+      "Supports cybersecurity risk assessment and planning",
+      "Helps institutions strengthen governance and security readiness"
+    ]
+  }
+]
