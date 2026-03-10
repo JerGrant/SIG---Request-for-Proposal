@@ -64,8 +64,51 @@ This prototype is meant to show how AI can support consulting work without treat
 
 ## Run locally
 
-Create a virtual environment, install the dependencies, and start the app:
+1. Clone the repo
+2. Create and activate a virtual environment
+3. Install dependencies
+4. Create a `.env` file
+5. Run the app
 
+### 1) Create and activate a virtual environment
+**Windows PowerShell**
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+### 2) Install dependencies
 ```bash
 pip install -r requirements.txt
 python -m streamlit run app.py
+```
+
+### 3) Create a .env file
+Past this into a file named .env:
+```env
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-5.4
+```
+
+### 4) Environment variables
+This project uses a local .env file for the OpenAI configuration.
+This OpenAI API Key can be setup here: https://platform.openai.com/chat
+It costs around 2 cents per run currently. 
+```env
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-5.4
+```
+
+### 5) Run the app (I use powershell console.)
+```bash
+cd "Where you placed the repository."
+.\.venv\Scripts\Activate.ps1
+python -m streamlit run app.py
+```
+
+
+
+
+
+
+
